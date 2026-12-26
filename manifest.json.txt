@@ -1,0 +1,9 @@
+{
+  "name": "IPSC 2",
+  "short_name": "IPSC 2",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "landscape"
+}
